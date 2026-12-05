@@ -1,0 +1,35 @@
+IPL MATCH ANALYZER REPORT
+========================
+
+TEAM PERFORMANCE
+                           Team  Matches Played  Matches Won  Win Percentage
+0   Royal Challengers Bangalore             240          116           48.95
+1                  Punjab Kings             246          112           45.53
+2                Delhi Capitals             252          115           46.00
+3                Mumbai Indians             261          144           55.17
+4         Kolkata Knight Riders             251          131           52.19
+5              Rajasthan Royals             221          112           51.14
+6               Deccan Chargers              75           29           38.67
+7           Chennai Super Kings             238          138           58.23
+8          Kochi Tuskers Kerala              14            6           42.86
+9                 Pune Warriors              46           12           26.67
+10          Sunrisers Hyderabad             182           88           48.35
+11                Gujarat Lions              30           13           43.33
+12      Rising Pune Supergiants              14            5           35.71
+13       Rising Pune Supergiant              16           10           62.50
+14         Lucknow Super Giants              44           24           55.81
+15               Gujarat Titans              45           28           62.22
+16  Royal Challengers Bengaluru              15            7           46.67
+
+TOP 10 PLAYERS
+player_of_match
+AB de Villiers    25
+CH Gayle          22
+RG Sharma         19
+V Kohli           18
+DA Warner         18
+MS Dhoni          17
+YK Pathan         16
+RA Jadeja         16
+SR Watson         16
+AD Russell        15
